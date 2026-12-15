@@ -168,9 +168,13 @@ public class MutableRegisterAutomaton extends RegisterAutomaton
         throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
     }
 
+    protected RALocation createLocation(int id, Boolean accepting) {
+        return new RALocation(id, accepting);
+    }
+
     @Override
     public RALocation addState(Boolean sp) {
-        RALocation lNew = new RALocation(ids++, sp);
+        RALocation lNew = createLocation(ids++, sp);
         this.locations.add(lNew);
         return lNew;
     }
@@ -303,6 +307,10 @@ public class MutableRegisterAutomaton extends RegisterAutomaton
         }
 
         return new RARun(locs, vals, symbols, transitions);
+    }
+
+    public Constants getConstants() {
+        return constants;
     }
 
 }
