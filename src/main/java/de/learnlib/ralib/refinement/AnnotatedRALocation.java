@@ -1,4 +1,4 @@
-package de.learnlib.ralib.minimization;
+package de.learnlib.ralib.refinement;
 
 import de.learnlib.ralib.automata.RALocation;
 import gov.nasa.jpf.constraints.api.Expression;

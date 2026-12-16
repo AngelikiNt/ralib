@@ -1,4 +1,4 @@
-package de.learnlib.ralib.minimization;
+package de.learnlib.ralib.refinement;
 
 import java.util.HashMap;
 import java.util.Map;
