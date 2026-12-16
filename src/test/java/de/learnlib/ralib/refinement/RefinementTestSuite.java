@@ -1,4 +1,4 @@
-package de.learnlib.ralib.minimization;
+package de.learnlib.ralib.refinement;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -8,7 +8,6 @@ import de.learnlib.ralib.TestUtil;
 import de.learnlib.ralib.automata.MutableRegisterAutomaton;
 import de.learnlib.ralib.automata.xml.RegisterAutomatonExporter;
 import de.learnlib.ralib.automata.xml.RegisterAutomatonImporter;
-import de.learnlib.ralib.refinement.OnlineRefinement;
 import de.learnlib.ralib.smt.ConstraintSolver;
 
 public class RefinementTestSuite extends RaLibTestSuite {
